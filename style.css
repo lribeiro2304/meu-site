@@ -1,0 +1,10 @@
+.contato-links a {
+  display: inline-block;
+  margin: 8px 0;
+  text-decoration: none;
+  color: #004488;
+  font-size: 1.1em;
+}
+.contato-links a i {
+  margin-right: 8px;
+}
